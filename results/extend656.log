@@ -1,0 +1,11 @@
+== Can any of 656 (5,5,42) graphs be extended to a (5,5,43) graph? ==
+  ... 100/656 checked, 0 extendable so far
+  ... 200/656 checked, 0 extendable so far
+  ... 300/656 checked, 0 extendable so far
+  ... 400/656 checked, 0 extendable so far
+  ... 500/656 checked, 0 extendable so far
+  ... 600/656 checked, 0 extendable so far
+
+  RESULT: 0 of 656 graphs extend to 43 vertices.
+  => NONE of the known (5,5,42) graphs extends to a (5,5,43) graph.
+     (computational crux behind the conjecture R(5,5)=43)

@@ -1,0 +1,12 @@
+no (5,5,42) found (seed 1); best energy reached = 122
+no (5,5,42) found (seed 11); best energy reached = 124
+no (5,5,42) found (seed 11); best energy reached = 124
+no (5,5,42) found (seed 13); best energy reached = 117
+no (5,5,42) found (seed 3); best energy reached = 118
+no (5,5,42) found (seed 3); best energy reached = 118
+no (5,5,42) found (seed 5); best energy reached = 121
+no (5,5,42) found (seed 5); best energy reached = 121
+no (5,5,42) found (seed 7); best energy reached = 121
+no (5,5,42) found (seed 7); best energy reached = 121
+no (5,5,42) found (seed 9); best energy reached = 120
+no (5,5,42) found (seed 9); best energy reached = 120

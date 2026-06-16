@@ -1,0 +1,8 @@
+ALGEBRAIC / CYCLIC (CIRCULANT) METHOD — (5,5,n) Ramsey graphs
+n   raw_passing  distinct_up_to_iso
+38  18           2
+40  24           4
+41  20           1   <- largest n: proves R(5,5) >= 42
+42  0            0   <- NO circulant reaches the critical order 42
+
+Representative (5,5,41) connection set: 1 2 3 5 10 13 15 16 17 19    (degree 20)

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" font-family="-apple-system,Helvetica,Arial,sans-serif">
+<rect width="900" height="420" fill="white"/>
+<text x="72" y="26" font-size="16" font-weight="600" fill="#111">Pooled adjacency spectrum of all 656 (5,5,42) graphs</text>
+<line x1="72.0" y1="46" x2="72.0" y2="362" stroke="#eee"/>
+<text x="72.0" y="380" font-size="11" fill="#555" text-anchor="middle">-6.647</text>
+<line x1="72" y1="362.0" x2="876" y2="362.0" stroke="#eee"/>
+<text x="64" y="366.0" font-size="11" fill="#555" text-anchor="end">0</text>
+<line x1="232.8" y1="46" x2="232.8" y2="362" stroke="#eee"/>
+<text x="232.8" y="380" font-size="11" fill="#555" text-anchor="middle">-1.14</text>
+<line x1="72" y1="298.8" x2="876" y2="298.8" stroke="#eee"/>
+<text x="64" y="302.8" font-size="11" fill="#555" text-anchor="end">194.8</text>
+<line x1="393.6" y1="46" x2="393.6" y2="362" stroke="#eee"/>
+<text x="393.6" y="380" font-size="11" fill="#555" text-anchor="middle">4.367</text>
+<line x1="72" y1="235.6" x2="876" y2="235.6" stroke="#eee"/>
+<text x="64" y="239.6" font-size="11" fill="#555" text-anchor="end">389.6</text>
+<line x1="554.4" y1="46" x2="554.4" y2="362" stroke="#eee"/>
+<text x="554.4" y="380" font-size="11" fill="#555" text-anchor="middle">9.874</text>
+<line x1="72" y1="172.4" x2="876" y2="172.4" stroke="#eee"/>
+<text x="64" y="176.4" font-size="11" fill="#555" text-anchor="end">584.4</text>
+<line x1="715.2" y1="46" x2="715.2" y2="362" stroke="#eee"/>
+<text x="715.2" y="380" font-size="11" fill="#555" text-anchor="middle">15.38</text>
+<line x1="72" y1="109.2" x2="876" y2="109.2" stroke="#eee"/>
+<text x="64" y="113.2" font-size="11" fill="#555" text-anchor="end">779.2</text>
+<line x1="876.0" y1="46" x2="876.0" y2="362" stroke="#eee"/>
+<text x="876.0" y="380" font-size="11" fill="#555" text-anchor="middle">20.89</text>
+<line x1="72" y1="46.0" x2="876" y2="46.0" stroke="#eee"/>
+<text x="64" y="50.0" font-size="11" fill="#555" text-anchor="end">974</text>
+<rect x="72" y="46" width="804" height="316" fill="none" stroke="#bbb"/>
+<text x="474" y="406" font-size="12" fill="#333" text-anchor="middle">eigenvalue</text>
+<text x="18" y="204" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 18 204)">count</text>
+<rect x="72.0" y="250.1" width="6.2" height="111.9" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="78.7" y="213.1" width="6.2" height="148.9" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="85.4" y="301.0" width="6.2" height="61.0" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="92.1" y="327.0" width="6.2" height="35.0" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="98.8" y="305.9" width="6.2" height="56.1" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="105.5" y="209.5" width="6.2" height="152.5" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="112.2" y="195.9" width="6.2" height="166.1" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="118.9" y="260.1" width="6.2" height="101.9" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="125.6" y="154.0" width="6.2" height="208.0" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="132.3" y="136.2" width="6.2" height="225.8" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="139.0" y="125.8" width="6.2" height="236.2" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="145.7" y="149.8" width="6.2" height="212.2" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="152.4" y="197.5" width="6.2" height="164.5" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="159.1" y="183.2" width="6.2" height="178.8" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="165.8" y="126.5" width="6.2" height="235.5" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="172.5" y="75.8" width="6.2" height="286.2" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="179.2" y="257.5" width="6.2" height="104.5" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="185.9" y="285.1" width="6.2" height="76.9" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="192.6" y="293.9" width="6.2" height="68.1" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="199.3" y="213.1" width="6.2" height="148.9" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="206.0" y="177.7" width="6.2" height="184.3" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="212.7" y="262.4" width="6.2" height="99.6" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="219.4" y="109.9" width="6.2" height="252.1" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="226.1" y="128.7" width="6.2" height="233.3" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="232.8" y="70.7" width="6.2" height="291.3" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="239.5" y="136.8" width="6.2" height="225.2" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="246.2" y="260.8" width="6.2" height="101.2" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="252.9" y="198.5" width="6.2" height="163.5" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="259.6" y="56.7" width="6.2" height="305.3" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="266.3" y="123.2" width="6.2" height="238.8" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="273.0" y="110.9" width="6.2" height="251.1" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="279.7" y="184.2" width="6.2" height="177.8" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="286.4" y="199.5" width="6.2" height="162.5" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="293.1" y="216.0" width="6.2" height="146.0" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="299.8" y="236.4" width="6.2" height="125.6" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="306.5" y="310.7" width="6.2" height="51.3" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="313.2" y="276.0" width="6.2" height="86.0" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="319.9" y="197.2" width="6.2" height="164.8" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="326.6" y="46.0" width="6.2" height="316.0" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="333.3" y="170.6" width="6.2" height="191.4" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="340.0" y="185.2" width="6.2" height="176.8" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="346.7" y="203.7" width="6.2" height="158.3" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="353.4" y="122.2" width="6.2" height="239.8" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="360.1" y="133.3" width="6.2" height="228.7" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="366.8" y="96.9" width="6.2" height="265.1" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="373.5" y="234.8" width="6.2" height="127.2" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="380.2" y="268.6" width="6.2" height="93.4" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="386.9" y="175.4" width="6.2" height="186.6" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="393.6" y="250.7" width="6.2" height="111.3" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="400.3" y="302.0" width="6.2" height="60.0" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="407.0" y="343.2" width="6.2" height="18.8" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="413.7" y="250.7" width="6.2" height="111.3" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="420.4" y="205.3" width="6.2" height="156.7" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="427.1" y="315.9" width="6.2" height="46.1" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="849.2" y="361.7" width="6.2" height="0.3" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="855.9" y="277.0" width="6.2" height="85.0" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="862.6" y="302.0" width="6.2" height="60.0" fill="#d23b3b" fill-opacity="0.8"/>
+<rect x="869.3" y="294.5" width="6.2" height="67.5" fill="#d23b3b" fill-opacity="0.8"/>
+<text x="872" y="44" font-size="11" fill="#666" text-anchor="end">656×42 = 27552 eigenvalues</text>
+</svg>

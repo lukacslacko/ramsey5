@@ -1,0 +1,19 @@
+=== convergence test at the critical order (4,4,17) ===
+reference set (McKay): 1 graph(s) up to isomorphism
+
+method                    #found  subset of ref?   recovered
+circulant (algebraic)          1            True         1/1
+local search (Exoo)            1            True         1/1
+SAT solvers                    1            True         1/1
+
+union of all methods recovers 1/1 of the reference graphs; all inside reference: True
+
+=== convergence test at the critical order (4,4,16) ===
+reference set (McKay): 2 graph(s) up to isomorphism
+
+method                    #found  subset of ref?   recovered
+circulant (algebraic)          0            True         0/2
+local search (Exoo)            2            True         2/2
+SAT solvers                    2            True         2/2
+
+union of all methods recovers 2/2 of the reference graphs; all inside reference: True

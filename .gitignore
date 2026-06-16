@@ -1,0 +1,19 @@
+# compiled C tools (build with `make`)
+src/circulant
+src/verify
+src/localsearch
+*.o
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# local markdown-viewer assets (loaded from CDN instead; see index.html)
+assets/
+
+# scratch / large regenerable solver logs
+*.pdf
+results/ortools*.log
+results/circ42_connsets.txt

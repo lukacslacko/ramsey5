@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" font-family="-apple-system,Helvetica,Arial,sans-serif">
+<rect width="900" height="420" fill="white"/>
+<text x="72" y="26" font-size="16" font-weight="600" fill="#111">Pooled degree distribution of all 656 graphs</text>
+<line x1="72.0" y1="46" x2="72.0" y2="362" stroke="#eee"/>
+<text x="72.0" y="380" font-size="11" fill="#555" text-anchor="middle">14</text>
+<line x1="72" y1="362.0" x2="876" y2="362.0" stroke="#eee"/>
+<text x="64" y="366.0" font-size="11" fill="#555" text-anchor="end">0</text>
+<line x1="232.8" y1="46" x2="232.8" y2="362" stroke="#eee"/>
+<text x="232.8" y="380" font-size="11" fill="#555" text-anchor="middle">17</text>
+<line x1="72" y1="298.8" x2="876" y2="298.8" stroke="#eee"/>
+<text x="64" y="302.8" font-size="11" fill="#555" text-anchor="end">1999</text>
+<line x1="393.6" y1="46" x2="393.6" y2="362" stroke="#eee"/>
+<text x="393.6" y="380" font-size="11" fill="#555" text-anchor="middle">20</text>
+<line x1="72" y1="235.6" x2="876" y2="235.6" stroke="#eee"/>
+<text x="64" y="239.6" font-size="11" fill="#555" text-anchor="end">3998</text>
+<line x1="554.4" y1="46" x2="554.4" y2="362" stroke="#eee"/>
+<text x="554.4" y="380" font-size="11" fill="#555" text-anchor="middle">23</text>
+<line x1="72" y1="172.4" x2="876" y2="172.4" stroke="#eee"/>
+<text x="64" y="176.4" font-size="11" fill="#555" text-anchor="end">5998</text>
+<line x1="715.2" y1="46" x2="715.2" y2="362" stroke="#eee"/>
+<text x="715.2" y="380" font-size="11" fill="#555" text-anchor="middle">26</text>
+<line x1="72" y1="109.2" x2="876" y2="109.2" stroke="#eee"/>
+<text x="64" y="113.2" font-size="11" fill="#555" text-anchor="end">7997</text>
+<line x1="876.0" y1="46" x2="876.0" y2="362" stroke="#eee"/>
+<text x="876.0" y="380" font-size="11" fill="#555" text-anchor="middle">29</text>
+<line x1="72" y1="46.0" x2="876" y2="46.0" stroke="#eee"/>
+<text x="64" y="50.0" font-size="11" fill="#555" text-anchor="end">9996</text>
+<rect x="72" y="46" width="804" height="316" fill="none" stroke="#bbb"/>
+<text x="474" y="406" font-size="12" fill="#333" text-anchor="middle">vertex degree</text>
+<text x="18" y="204" font-size="12" fill="#333" text-anchor="middle" transform="rotate(-90 18 204)">count</text>
+<rect x="340.0" y="242.5" width="53.1" height="119.5" fill="#2f855a" fill-opacity="0.8"/>
+<rect x="393.6" y="46.0" width="53.1" height="316.0" fill="#2f855a" fill-opacity="0.8"/>
+<rect x="447.2" y="46.0" width="53.1" height="316.0" fill="#2f855a" fill-opacity="0.8"/>
+<rect x="500.8" y="242.5" width="53.1" height="119.5" fill="#2f855a" fill-opacity="0.8"/>
+<text x="872" y="44" font-size="11" fill="#666" text-anchor="end">avg 20.50</text>
+</svg>

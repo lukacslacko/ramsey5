@@ -1,0 +1,13 @@
+AGGREGATE PROPERTIES OF THE 656 (5,5,42) RAMSEY GRAPHS
+======================================================
+vertices: 42   graphs: 656 (328 + 328 complements)
+edges            : min 423  max 438  mean 430.5  (C(42,2)=861)
+degree (pooled)  : min 19  max 22  mean 20.50  (~ (42-1)/2 = 20.5)
+triangles/graph  : min 1296  max 1376  mean 1336
+largest eigenvalue (Perron, ~avg degree): 20.178 .. 20.889  mean 20.537
+2nd eigenvalue   : 5.129 .. 5.646  mean 5.414
+least eigenvalue : -6.647 .. -6.129  mean -6.414
+spectral gap lam1-lam2 : mean 15.123  (large gap => quasirandom/expander-like)
+|lam2|,|lam_n| ~ 6.41, well within the Ramanujan bound 2*sqrt(d-1) ~ 8.83: strongly quasirandom (the pseudo-random
+                   behaviour expected of extremal Ramsey graphs)
+symmetry (from nauty): 0 vertex-transitive; 424 rigid (|Aut|=1), 232 with |Aut|=2; none regular

@@ -1,0 +1,29 @@
+WHAT THE 656 (5,5,42) RAMSEY GRAPHS LOOK LIKE
+==============================================
+(computed from McKay's r55_42some.g6 = 328 graphs, plus their 328 complements)
+
+COUNT
+  656 distinct up to isomorphism (verified by nauty shortg).
+  Complement-closed: the set = 328 graphs + their 328 complements, all distinct,
+  so none is self-complementary and no two of the 328 are complements of each other.
+
+DEGREE / REGULARITY
+  NONE of the 656 is regular.
+  Edge counts range 423..438 (out of C(42,2)=861); average degree ~ 20.5 = (42-1)/2.
+  i.e. they are near-balanced but genuinely irregular.
+
+SYMMETRY (automorphism group, via nauty pickg/countg)
+  vertex-transitive : 0  of 656
+  |Aut| = 1 (rigid) : 424 of 656
+  |Aut| = 2         : 232 of 656
+  |Aut| >= 3        : 0  of 656
+
+INTERPRETATION
+  These critical graphs are essentially STRUCTURELESS: almost half are completely
+  rigid, the rest have a single involution, and not one is vertex-transitive.
+  This is the opposite of the highly symmetric graphs that settle smaller cases
+  (C5 for R(3,3); the Paley graph for R(4,4); the unique 20-regular circulant for
+  (5,5,41)).  Because they have no exploitable symmetry, no algebraic / group /
+  circulant construction can produce them -- which is exactly why the exhaustive
+  circulant search returns 0 at n=42, and why heuristic local search and SAT
+  solvers are the tools that actually find them.
